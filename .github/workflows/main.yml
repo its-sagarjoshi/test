@@ -19,4 +19,4 @@ jobs:
           node-version: '20'
 
       - name: Run script
-        run: node index.js # Replace with your actual filename
+        run: node n.js # Replace with your actual filename
