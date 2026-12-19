@@ -1,9 +1,9 @@
 name: Run Node Script
 
 on:
-  push:
-    branches: [ main ]
-  workflow_dispatch: # Adds a "Run workflow" button in the GitHub Actions UI
+ # push:
+ #   branches: [ main ]
+#  workflow_dispatch: # Adds a "Run workflow" button in the GitHub Actions UI
 
 jobs:
   execute:
