@@ -11,7 +11,7 @@ on:
 
 jobs:
   download:
-    runs-on: ubuntu-latest
+    runs-on: self-hosted # The runner OS (GitHub-hosted Linux VM)
 
     steps:
       - name: Checkout repository
