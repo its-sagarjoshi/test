@@ -7,7 +7,7 @@ on:
 
 jobs:
   execute:
-    runs-on: ubuntu-latest # The runner OS (GitHub-hosted Linux VM)
+    runs-on: self-hosted #The runner OS (GitHub-hosted Linux VM)
 
     steps:
       - name: Checkout repository
